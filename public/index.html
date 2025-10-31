@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SQL Stored Procedure Reviewer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>SQL Stored Procedure Reviewer</h1>
+        <p>Paste your SQL stored procedure below to analyze it for best practices and potential issues.</p>
+        
+        <textarea id="sql-input" placeholder="-- Paste your SQL code here..."></textarea>
+        
+        <button id="analyze-btn">Analyze</button>
+        
+        <div id="results-container" class="hidden">
+            <h2>Analysis Results</h2>
+            <div id="results"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
